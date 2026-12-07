@@ -1,1 +1,176 @@
-{"app":{"demo":"Demo lookbook — all prices and sets are examples, no real orders","name":"SOLÈNE","tagline":"Wardrobe · Resort 2027"},"bag":{"address":"Delivery address","addressPlaceholder":"Street, city","checkout":"Checkout (demo)","continueShopping":"Continue browsing","demoNote":"Demo checkout — no payment is taken and no order is really placed.","email":"Email","emailPlaceholder":"you@example.com","empty":"Your bag is empty.","emptyHint":"Pick a look and add the set to your bag.","invalidEmail":"Please enter a valid email address.","invalidName":"Please enter your name.","name":"Full name","namePlaceholder":"Your name","orderNumber":"Order number","orderPlaced":"Demo order placed!","orderThanks":"Thank you — this was a demo, so nothing is on its way. Your bag has been cleared.","placeOrder":"Place demo order","remove":"Remove","subtotal":"Subtotal","title":"Your bag"},"colors":{"butter":"BUTTER","ink":"INK","sand":"SAND","sky":"SKY","terracotta":"TERRACOTTA","title":"Colour"},"footer":{"demoNote":"Demo lookbook — an original rebuild from the reel frames. All sets, prices and stories are examples.","invalid":"Please enter a valid email address.","newsletter":"The Resort letter","newsletterText":"One letter a season: new looks, fabric notes and private previews. No spam.","placeholder":"you@example.com","rights":"Solène Wardrobe. All rights reserved.","subscribe":"Subscribe","success":"You are on the list — welcome to Resort 2027!"},"hero":{"counter":"RESORT 2027","pickLabel":"Pick a look","sub":"Five sets, five colours, one wardrobe. Choose a look and watch the pieces fly onto the model — then take the whole set home.","title1":"Pick a look.","title2":"Watch it dress her."},"looks":{"addToBag":"Add the look to bag","added":"Added to bag","dressed":"Dressed — the full set is on the model","dressing":"Dressing the model…","gridSubtitle":"Every look in the collection. Tap any card to dress the model in it.","gridTitle":"The lookbook","pieces":"PIECES","piecesTitle":"In this set","selectLook":"Select this look","setLabel":"The set"},"nav":{"bag":"Bag","collection":"Collection","looks":"Looks","menu":"Menu","story":"Story"},"sets":{"look1":{"desc":"Soft tailoring in warm sand — a suit that feels like late afternoon light.","name":"The Sand set","piece1":"Tailored blazer","piece2":"Wide-leg trousers","piece3":"Silk camisole"},"look2":{"desc":"Pale sky blue, cut clean — cool, calm and made for long resort days.","name":"The Sky set","piece1":"Relaxed blazer","piece2":"Pleated midi skirt","piece3":"Cotton poplin shirt"},"look3":{"desc":"Butter yellow, soft as morning — the lightest set in the collection.","name":"The Butter set","piece1":"Soft knit cardigan","piece2":"High-waist trousers","piece3":"Ribbed vest top"},"look4":{"desc":"Deep ink, sharp lines — evening tailoring with a quiet edge.","name":"The Ink set","piece1":"Sharp-shoulder blazer","piece2":"Slim tailored trousers","piece3":"Silk slip top"},"look5":{"desc":"Warm terracotta, sun-baked — the colour of clay and late summer.","name":"The Terracotta set","piece1":"Relaxed linen blazer","piece2":"Wide-leg linen trousers","piece3":"Satin camisole"}},"story":{"stat1Label":"Looks in the collection","stat1Value":"5","stat2Label":"Pieces per set","stat2Value":"3","stat3Label":"Colours","stat3Value":"5","text1":"Solène began with one question: what if a wardrobe was only five perfect sets? No clutter, no almost-right pieces — just looks that dress you in a minute and carry you from morning to evening.","text2":"Resort 2027 is cut in soft tailoring, washed silk and linen, in five colours taken from the coast at golden hour: butter, ink, sand, terracotta and sky.","title":"Resort 2027 — the story"},"ui":{"close":"Close","favourite":"Save to favourites","favourited":"Saved to favourites","next":"Next look","prev":"Previous look"}}
+{
+  "nav": {
+    "links": [
+      "Service",
+      "The edit",
+      "Pricing"
+    ],
+    "cta": "Book a session",
+    "menu": "Menu",
+    "close": "Close",
+    "skip": "Skip to content",
+    "lang": "Switch to Arabic"
+  },
+  "hero": {
+    "eyebrow": "Wardrobe consulting · Cairo",
+    "title": "A wardrobe of thirty pieces that all work.",
+    "subtitle": "We come to your flat, take everything out, and put back only what you wear. Then we write a list of the nine things worth buying, in the order worth buying them.",
+    "specs": [
+      {
+        "label": "Session",
+        "value": "3 hours"
+      },
+      {
+        "label": "Wardrobe",
+        "value": "30 pieces"
+      },
+      {
+        "label": "Follow-up",
+        "value": "6 weeks"
+      }
+    ],
+    "cta": "How it works",
+    "photoAlt": "A rail of clothes being sorted in a bright room"
+  },
+  "rail": {
+    "eyebrow": "The method",
+    "title": "Sort, photograph, list",
+    "items": [
+      {
+        "caption": "Everything out"
+      },
+      {
+        "caption": "Photographed piece by piece"
+      },
+      {
+        "caption": "The keep pile"
+      },
+      {
+        "caption": "The list, written by hand"
+      }
+    ]
+  },
+  "specs": {
+    "eyebrow": "The service",
+    "title": "What three hours buys",
+    "rows": [
+      {
+        "label": "Session",
+        "value": "Three hours at home, one client at a time"
+      },
+      {
+        "label": "Outcome",
+        "value": "A 30-piece wardrobe and a shopping list of nine"
+      },
+      {
+        "label": "Photographs",
+        "value": "Every kept piece, shot for your reference"
+      },
+      {
+        "label": "Follow-up",
+        "value": "Six weeks of WhatsApp for outfit questions"
+      },
+      {
+        "label": "Shopping",
+        "value": "Optional, at your budget, in stores you already use"
+      },
+      {
+        "label": "Repeat",
+        "value": "Seasonal, twice a year, at half rate"
+      }
+    ]
+  },
+  "craft": {
+    "eyebrow": "The idea",
+    "title": "Most wardrobes fail on the fifth piece, not the fiftieth",
+    "body": "People do not need more clothes, they need the pieces they own to talk to each other. We work from what is already in the flat, because the fastest way to a wardrobe that works is to stop buying the wrong things.",
+    "body2": "Thirty is a number we arrived at after four hundred wardrobes. Below it, people run out of combinations; above it, they stop seeing what they own.",
+    "photoAlt": "Folded clothes on a bed in daylight",
+    "photoAlt2": "A notebook list of pieces beside a wardrobe",
+    "caption": "A session in Maadi, October"
+  },
+  "lineup": {
+    "eyebrow": "Pricing",
+    "title": "Three ways to work together",
+    "intro": "All sessions are in person in Cairo. Travel outside the city is charged at cost.",
+    "items": [
+      {
+        "name": "The session",
+        "meta": "3 hours · at home",
+        "detail": "The full sort, photographs of everything kept, and the nine-piece list. The one most people book.",
+        "price": "EGP 6,500"
+      },
+      {
+        "name": "The season",
+        "meta": "2 sessions · 6 weeks apart",
+        "detail": "A spring and autumn sort with the list between them, plus shopping together if you want it.",
+        "price": "EGP 11,000"
+      },
+      {
+        "name": "The edit",
+        "meta": "90 minutes · remote",
+        "detail": "Send twenty photographs of what you wear most and we send back a written edit and five outfits.",
+        "price": "EGP 2,400"
+      }
+    ]
+  },
+  "enquire": {
+    "eyebrow": "Book",
+    "title": "Start with one session",
+    "body": "Tell us the area and the kind of wardrobe you are trying to end up with. We reply with two dates.",
+    "note": "Two clients a week, so book a fortnight ahead."
+  },
+  "form": {
+    "name": "Name",
+    "email": "Email",
+    "message": "Area, and what you want the wardrobe to do",
+    "namePlaceholder": "Karim Mohamady",
+    "emailPlaceholder": "you@example.com",
+    "messagePlaceholder": "Zamalek, work clothes that are not suits",
+    "submit": "Request a session",
+    "success": "Request sent. We reply with two dates this week.",
+    "error": "Check the name and email, then send again."
+  },
+  "footer": {
+    "blurb": "Garde-Robe is a one-person wardrobe consultancy in Cairo: a three-hour sort at home, thirty kept pieces and a nine-item list.",
+    "columns": [
+      {
+        "title": "Service",
+        "links": [
+          "The session",
+          "The season",
+          "The edit"
+        ]
+      },
+      {
+        "title": "Method",
+        "links": [
+          "Why thirty",
+          "Photographs",
+          "Follow-up"
+        ]
+      },
+      {
+        "title": "Contact",
+        "links": [
+          "Book",
+          "Instagram",
+          "Email"
+        ]
+      }
+    ],
+    "copyright": "© 2026 Garde-Robe, Cairo",
+    "privacy": "Privacy",
+    "terms": "Terms",
+    "cookieText": "Two values in your browser: the language you picked and this notice. No tracking, no adverts.",
+    "cookieAccept": "Accept",
+    "cookieDecline": "Decline",
+    "legalClose": "Close",
+    "privacyBody": "This page keeps the language you chose and whether you dismissed this notice in localStorage. Nothing is sent to a server.\n\nNo analytics or advertising scripts run here. The form on this page is a demonstration: it validates what you type and then discards it on reload.\n\nPhotography is licensed under the Unsplash licence and stored with the site.",
+    "termsBody": "This site is a design demonstration. Nothing here sells anything, takes payment or ships a product, and prices, specifications, staff and stock are illustrative.\n\nThe design and copy are a portfolio sample; commercial reuse should be agreed with the repository owner."
+  },
+  "meta": {
+    "title": "GARDE-ROBE — A wardrobe of thirty pieces that all work.",
+    "description": "We come to your flat, take everything out, and put back only what you wear. Then we write a list of the nine things worth buying, in the order worth buying them."
+  }
+}
