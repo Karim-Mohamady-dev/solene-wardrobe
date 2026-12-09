@@ -87,7 +87,7 @@ export const en = {
     "body": "People do not need more clothes, they need the pieces they own to talk to each other. We work from what is already in the flat, because the fastest way to a wardrobe that works is to stop buying the wrong things.",
     "body2": "Thirty is a number we arrived at after four hundred wardrobes. Below it, people run out of combinations; above it, they stop seeing what they own.",
     "photoAlt": "Folded clothes on a bed in daylight",
-    "photoAlt2": "A notebook list of pieces beside a wardrobe",
+    "photoAlt2": "Pencil fashion sketches with pens on a desk",
     "caption": "A session in Maadi, October"
   },
   "lineup": {
@@ -266,7 +266,7 @@ const ar: Dict = {
     "body": "الناس لا تحتاج ملابس أكثر، بل تحتاج أن تتحدث قطعها مع بعضها. نعمل على ما هو موجود في الشقة، لأن أسرع طريق لخزانة تعمل هو التوقف عن شراء الأشياء الخطأ.",
     "body2": "الثلاثون رقم وصلنا إليه بعد أربعمائة خزانة. تحته تنفد التوليفات، وفوقه يتوقف الناس عن رؤية ما يملكون.",
     "photoAlt": "ملابس مطوية على سرير في ضوء النهار",
-    "photoAlt2": "قائمة في دفتر بجانب خزانة",
+    "photoAlt2": "رسومات أزياء بالقلم الرصاص وأقلام على مكتب",
     "caption": "جلسة في المعادي، أكتوبر"
   },
   "lineup": {
